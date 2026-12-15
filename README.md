@@ -6,7 +6,7 @@ Built for **medieval market fans, reenactors, and living-history enthusiasts** �
 
 - **Medieval events** — query 8,900+ markets, concerts, castle experiences, living-history events, and renaissance faires across 27 countries in Europe and North America, by **location + radius + date range** (updated weekly)
 - **Permanent POIs** — 1,900+ meaderies, mead producers, castles, and medieval restaurants, also searchable by geo-radius
-- **Historical recipes** — 11,800+ recipes from **ninety-one sources** (cookbooks, cellar books, bee-keeping treatises, a pharmacopoeia and a herbal) spanning c. 1300–1700, with modern German adaptations, structured ingredient lists, original manuscript transcripts, and a controlled tag vocabulary for dish-type, diet, and social-class filtering
+- **Historical recipes** — 11,800+ recipes from **ninety-two sources** (cookbooks, cellar books, bee-keeping treatises, two pharmacopoeias and a herbal) spanning c. 1300–1700, with modern German adaptations, structured ingredient lists, original manuscript transcripts, and a controlled tag vocabulary for dish-type, diet, and social-class filtering
 
 → **[fyndling.de](https://fyndling.de)** — the web app behind this data
 
@@ -123,7 +123,7 @@ List all available cookbooks with metadata (year, language, region, recipe count
 
 No parameters.
 
-**Sources** (91 active sources, ordered by date):
+**Sources** (92 active sources, ordered by date):
 
 | Key | Title | Year | Language | Recipes |
 |---|---|---|---|---|
@@ -199,6 +199,7 @@ No parameters.
 | `rontzier` | Kunstbuch von mancherley Essen (Frantz de Rontzier) | 1598 | Early New High German (Brunswick printing language, Wolfenbüttel) | 2636 |
 | `plat_delightes` | Delightes for Ladies: distilled waters and spirits (spirit of wine, aqua composita, rosa solis, usquebath, cinnamon water, spirit of honey), bottle ale, beer and wormwood wine (Hugh Plat) | 1602 | Early Modern English (London) | 14 |
 | `serres` | Le Théâtre d’agriculture et mesnage des champs, artificial drinks: cider, perry, fruit wines, beer, hydromel, hypocras, artificial malmsey (Olivier de Serres) | 1605 | Early Modern French (Paris) | 13 |
+| `du_chesne` | Pharmacopoea dogmaticorum restituta, Book I ch. XI: mead, apothecaries' honey water, cherry honey water and the spiced mead of the Elector Palatine (Joseph Du Chesne / Quercetanus) | 1607 | Apothecaries' Latin (Frankfurt am Main printing) | 4 |
 | `folger_longe` | Receipt book of Sarah Longe (Folger MS V.a.425) | 17th c. | Early Modern English (household manuscript, later hands to the 18th c.) | 141 |
 | `syreniusz` | Zielnik herbarzem (Szymon Syreński / Syreniusz), barley, rye and starch chapters | 1613 | Middle Polish (Kraków) | 31 |
 | `catchmay` | A booke of medicens (Frances Catchmay, Wellcome MS.184a), p. 51: herbal metheglin | ~1625 | Early Modern English (England, household manuscript) | 1 |
@@ -258,7 +259,7 @@ Search historical recipes with filtering and ingredient matching.
 | `course` | string | — | See course types below |
 | `difficulty_max` | integer 1–3 | — | 1=easy, 2=medium, 3=advanced |
 | `lagerkueche` | boolean | — | Only recipes suitable for outdoor/camp cooking |
-| `source_key` | string | — | Filter by cookbook key. Call `list_recipe_sources` for the full list (91 active sources). |
+| `source_key` | string | — | Filter by cookbook key. Call `list_recipe_sources` for the full list (92 active sources). |
 | `dietary` | string | — | `vegetarian` (no meat/fish, eggs/dairy allowed) or `vegan` (no animal products; almond milk and honey accepted by convention). Vegan recipes are also tagged vegetarian, so `vegetarian` includes the vegan ones. Equivalent to `tags=["vegetarisch"]` / `tags=["vegan"]`. |
 | `tags` | string[] | — | Controlled-vocabulary tag filter (AND logic, max 6). Vocabulary: `pasta`, `reis`, `brei`, `beilage`, `huelsenfruechte`, `brot` (dish type); `vegetarisch`, `vegan`, `fastenspeise` (diet); `hofkueche`, `buergerlich`, `bauernkueche` (social class). Call `list_recipe_tags` for descriptions. |
 | `epoch_from` | integer | — | Earliest source year (e.g. `1300`) |
@@ -480,7 +481,7 @@ Compose a multi-course menu from historical recipes, one recipe per course. Per 
 
 **Events:** Germany, Austria, Switzerland, France, Poland, Czech Republic, Italy, Spain, Portugal, UK, Ireland, Belgium, Netherlands, Luxembourg, Denmark, Sweden, Norway, Finland, Estonia, Lithuania, and more — plus renaissance faires in the United States, Canada, Mexico, and beyond.
 
-**Recipes:** Ninety-one sources spanning Old Danish, Old French, Middle High German, Middle English, Tuscan Volgare, Medieval Latin, Humanist Latin, Apothecaries' Latin, Middle Dutch, Early New High German (Bavarian, Alemannic–Swabian, Rhine-Franconian, Ripuarian, Upper Saxon), Early Italian, Early Czech, Early Modern Dutch, Early Modern English, Early Modern French, Middle Polish, Late Old Swedish and Early Russian — from Copenhagen, Stockholm, Paris, London, Würzburg, Florence, the papal court at Rome, Ghent, Cologne, Solothurn, Chur, Speyer, the Middle Rhine near Bacharach, the Upper Rhine, northern Italy, Prague, Frankfurt-am-Main, Meissen (Munich, BSB Cgm 4128), and a dense cluster of South-German manuscripts: Michaelbeuern (Salzburg), Munich (BSB Cgm 384, 467, 725, 811, 5919, Cgm 349, Clm 15632), Tegernsee, Rott am Inn, Dietramszell, Regensburg, the Cistercian abbey of Heilsbronn in Franconia (Erlangen, MS 457), probably Nuremberg (Erlangen, MS.B 37), the Reichenau/Lake Constance region (Karlsruhe, Cod. Aug. pap. 125), the lower Inn valley (Karlsruhe, Cod. Donaueschingen 793), and the Teutonic-Order Königsberg fragment; later printed cookbooks, cellar and bee books from Vienna, Strasbourg, Heidelberg, Wolfenbüttel, Leiden, London, Kraków, Halberstadt, Amsterdam, Nuremberg, Rostock and Riga, and an estate household book from the Grand Duchy of Lithuania, the pharmacopoeia of the Barcelona apothecaries, and the Muscovite household manual Domostroi. Covering c. 1300 to 1700.
+**Recipes:** Ninety-two sources spanning Old Danish, Old French, Middle High German, Middle English, Tuscan Volgare, Medieval Latin, Humanist Latin, Apothecaries' Latin, Middle Dutch, Early New High German (Bavarian, Alemannic–Swabian, Rhine-Franconian, Ripuarian, Upper Saxon), Early Italian, Early Czech, Early Modern Dutch, Early Modern English, Early Modern French, Middle Polish, Late Old Swedish and Early Russian — from Copenhagen, Stockholm, Paris, London, Würzburg, Florence, the papal court at Rome, Ghent, Cologne, Solothurn, Chur, Speyer, the Middle Rhine near Bacharach, the Upper Rhine, northern Italy, Prague, Frankfurt-am-Main, Meissen (Munich, BSB Cgm 4128), and a dense cluster of South-German manuscripts: Michaelbeuern (Salzburg), Munich (BSB Cgm 384, 467, 725, 811, 5919, Cgm 349, Clm 15632), Tegernsee, Rott am Inn, Dietramszell, Regensburg, the Cistercian abbey of Heilsbronn in Franconia (Erlangen, MS 457), probably Nuremberg (Erlangen, MS.B 37), the Reichenau/Lake Constance region (Karlsruhe, Cod. Aug. pap. 125), the lower Inn valley (Karlsruhe, Cod. Donaueschingen 793), and the Teutonic-Order Königsberg fragment; later printed cookbooks, cellar and bee books from Vienna, Strasbourg, Heidelberg, Wolfenbüttel, Leiden, London, Kraków, Halberstadt, Amsterdam, Nuremberg, Rostock and Riga, and an estate household book from the Grand Duchy of Lithuania, the pharmacopoeias of the Barcelona apothecaries and of Joseph Du Chesne, and the Muscovite household manual Domostroi. Covering c. 1300 to 1700.
 
 Notable sources: The Harpestreng manuscript (NKS 66, ~1300) is the earliest surviving cookbook from northern Europe. Le Viandier de Taillevent (~1300) is one of the most influential French court cookbooks of the Middle Ages. The Registrum Coquine of Johannes von Bockenheim (~1433, BnF Ms. Latin 7054) is a Latin compilation from the papal court of Martin V that explicitly labels recipes by social class — "pro magnatibus", "pro communibus", "pro rusticis". The Ghent manuscript (BHSL.HS.1035, ~1475) is the only fully preserved Middle Dutch recipe collection of its era. The Tegernseer Speisenbuch (BSB Cgm 8137, 1453–1534) documents Benedictine monastery cuisine from Bavaria and contains the oldest known written record of the name *Rutschart* (today's *Ritschert*). The South-German manuscript cluster (Munich/Regensburg/Tegernsee) makes Fyndling one of the largest structured digital corpora of 15th–16th-century German cookbook recipes.
 
