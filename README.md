@@ -6,7 +6,7 @@ Built for **medieval market fans, reenactors, and living-history enthusiasts** �
 
 - **Medieval events** — query 8,900+ markets, concerts, castle experiences, living-history events, and renaissance faires across 27 countries in Europe and North America, by **location + radius + date range** (updated weekly)
 - **Permanent POIs** — 1,900+ meaderies, mead producers, castles, and medieval restaurants, also searchable by geo-radius
-- **Historical recipes** — 11,800+ recipes from **ninety-seven sources** (cookbooks, cellar books, bee-keeping treatises, two pharmacopoeias, a travel account, a herbal and a natural history of insects) spanning c. 1300–1700, with modern German adaptations, structured ingredient lists, original manuscript transcripts, and a controlled tag vocabulary for dish-type, diet, and social-class filtering
+- **Historical recipes** — 12,100+ recipes from **ninety-eight sources** (cookbooks, cellar books, bee-keeping treatises, two pharmacopoeias, a travel account, a herbal and a natural history of insects) spanning c. 1300–1700, with modern German adaptations, structured ingredient lists, original manuscript transcripts, and a controlled tag vocabulary for dish-type, diet, and social-class filtering
 
 → **[fyndling.de](https://fyndling.de)** — the web app behind this data
 
@@ -123,7 +123,7 @@ List all available cookbooks with metadata (year, language, region, recipe count
 
 No parameters.
 
-**Sources** (97 active sources, ordered by date):
+**Sources** (98 active sources, ordered by date):
 
 | Key | Title | Year | Language | Recipes |
 |---|---|---|---|---|
@@ -192,6 +192,7 @@ No parameters.
 | `koch_kellermeisterei` | Koch und Kellermeisterei | 1574 | Early New High German | 110 |
 | `rasch` | Weinbuch (Johann Rasch) | ~1580 | Early New High German (Bavarian-Austrian, Vienna/Munich) | 147 |
 | `rumpolt` | Ein new Kochbuch (Marx Rumpolt) | 1581 | Early New High German (Frankfurt/Mainz) | 2028 |
+| `dresden_b204` | Dresden Cookbook (Dresden, SLUB Mscr.Dresd.B.204) | late 16th c. | Early New High German (Upper Saxon, Dresden court kitchen) | 329 |
 | `plat` | The Jewell House of Art and Nature, Part 1: braggot, honey drinks, beer and cellar work (Hugh Plat) | 1594 | Early Modern English (London) | 9 |
 | `penot` | Tractatus varii, De Hydromelite: base mead, hop-juice mead and mead vinegar (Bernard G. Penot) | 1594 | Humanist Latin (Frankfurt am Main printing) | 3 |
 | `clutius` | Van de Byen, Book 3: Vanden Honich (Theodorus Clutius) | 1597 | Early Modern Dutch (Leiden) | 44 |
@@ -264,7 +265,7 @@ Search historical recipes with filtering and ingredient matching.
 | `course` | string | — | See course types below |
 | `difficulty_max` | integer 1–3 | — | 1=easy, 2=medium, 3=advanced |
 | `lagerkueche` | boolean | — | Only recipes suitable for outdoor/camp cooking |
-| `source_key` | string | — | Filter by cookbook key. Call `list_recipe_sources` for the full list (97 active sources). |
+| `source_key` | string | — | Filter by cookbook key. Call `list_recipe_sources` for the full list (98 active sources). |
 | `dietary` | string | — | `vegetarian` (no meat/fish, eggs/dairy allowed) or `vegan` (no animal products; almond milk and honey accepted by convention). Vegan recipes are also tagged vegetarian, so `vegetarian` includes the vegan ones. Equivalent to `tags=["vegetarisch"]` / `tags=["vegan"]`. |
 | `tags` | string[] | — | Controlled-vocabulary tag filter (AND logic, max 6). Vocabulary: `pasta`, `reis`, `brei`, `beilage`, `huelsenfruechte`, `brot` (dish type); `vegetarisch`, `vegan`, `fastenspeise` (diet); `hofkueche`, `buergerlich`, `bauernkueche` (social class). Call `list_recipe_tags` for descriptions. |
 | `epoch_from` | integer | — | Earliest source year (e.g. `1300`) |
@@ -486,7 +487,7 @@ Compose a multi-course menu from historical recipes, one recipe per course. Per 
 
 **Events:** Germany, Austria, Switzerland, France, Poland, Czech Republic, Italy, Spain, Portugal, UK, Ireland, Belgium, Netherlands, Luxembourg, Denmark, Sweden, Norway, Finland, Estonia, Lithuania, and more — plus renaissance faires in the United States, Canada, Mexico, and beyond.
 
-**Recipes:** Ninety-seven sources spanning Old Danish, Old French, Middle High German, Middle English, Tuscan Volgare, Medieval Latin, Humanist Latin, Apothecaries' Latin, Middle Dutch, Early New High German (Bavarian, Alemannic–Swabian, Rhine-Franconian, Ripuarian, Upper Saxon), Early Italian, Early Czech, Early Modern Dutch, Early Modern English, Early Modern French, Middle Polish, Late Old Swedish and Early Russian — from Copenhagen, Stockholm, Paris, London, Würzburg, Florence, the papal court at Rome, Ghent, Cologne, Solothurn, Chur, Speyer, the Middle Rhine near Bacharach, the Upper Rhine, northern Italy, Prague, Frankfurt-am-Main, Meissen (Munich, BSB Cgm 4128), and a dense cluster of South-German manuscripts: Michaelbeuern (Salzburg), Munich (BSB Cgm 384, 467, 725, 811, 5919, Cgm 349, Clm 15632), Tegernsee, Rott am Inn, Dietramszell, Regensburg, the Cistercian abbey of Heilsbronn in Franconia (Erlangen, MS 457), probably Nuremberg (Erlangen, MS.B 37), the Reichenau/Lake Constance region (Karlsruhe, Cod. Aug. pap. 125), the lower Inn valley (Karlsruhe, Cod. Donaueschingen 793), and the Teutonic-Order Königsberg fragment; later printed cookbooks, cellar and bee books from Vienna, Strasbourg, Heidelberg, Wolfenbüttel, Leiden, London, Kraków, Halberstadt, Amsterdam, Nuremberg, Rostock and Riga, and an estate household book from the Grand Duchy of Lithuania, the pharmacopoeias of the Barcelona apothecaries and of Joseph Du Chesne, Thomas Moufet's natural history of insects (printed in London), Adam Olearius's account of Moscow (printed in Schleswig), and the Muscovite household manual Domostroi. Covering c. 1300 to 1700.
+**Recipes:** Ninety-eight sources spanning Old Danish, Old French, Middle High German, Middle English, Tuscan Volgare, Medieval Latin, Humanist Latin, Apothecaries' Latin, Middle Dutch, Early New High German (Bavarian, Alemannic–Swabian, Rhine-Franconian, Ripuarian, Upper Saxon), Early Italian, Early Czech, Early Modern Dutch, Early Modern English, Early Modern French, Middle Polish, Late Old Swedish and Early Russian — from Copenhagen, Stockholm, Paris, London, Würzburg, Florence, the papal court at Rome, Ghent, Cologne, Solothurn, Chur, Speyer, the Middle Rhine near Bacharach, the Upper Rhine, northern Italy, Prague, Frankfurt-am-Main, Meissen (Munich, BSB Cgm 4128), the Dresden court kitchen (SLUB Mscr.Dresd.B.204), and a dense cluster of South-German manuscripts: Michaelbeuern (Salzburg), Munich (BSB Cgm 384, 467, 725, 811, 5919, Cgm 349, Clm 15632), Tegernsee, Rott am Inn, Dietramszell, Regensburg, the Cistercian abbey of Heilsbronn in Franconia (Erlangen, MS 457), probably Nuremberg (Erlangen, MS.B 37), the Reichenau/Lake Constance region (Karlsruhe, Cod. Aug. pap. 125), the lower Inn valley (Karlsruhe, Cod. Donaueschingen 793), and the Teutonic-Order Königsberg fragment; later printed cookbooks, cellar and bee books from Vienna, Strasbourg, Heidelberg, Wolfenbüttel, Leiden, London, Kraków, Halberstadt, Amsterdam, Nuremberg, Rostock and Riga, and an estate household book from the Grand Duchy of Lithuania, the pharmacopoeias of the Barcelona apothecaries and of Joseph Du Chesne, Thomas Moufet's natural history of insects (printed in London), Adam Olearius's account of Moscow (printed in Schleswig), and the Muscovite household manual Domostroi. Covering c. 1300 to 1700.
 
 Notable sources: The Harpestreng manuscript (NKS 66, ~1300) is the earliest surviving cookbook from northern Europe. Le Viandier de Taillevent (~1300) is one of the most influential French court cookbooks of the Middle Ages. The Registrum Coquine of Johannes von Bockenheim (~1433, BnF Ms. Latin 7054) is a Latin compilation from the papal court of Martin V that explicitly labels recipes by social class — "pro magnatibus", "pro communibus", "pro rusticis". The Ghent manuscript (BHSL.HS.1035, ~1475) is the only fully preserved Middle Dutch recipe collection of its era. The Tegernseer Speisenbuch (BSB Cgm 8137, 1453–1534) documents Benedictine monastery cuisine from Bavaria and contains the oldest known written record of the name *Rutschart* (today's *Ritschert*). The South-German manuscript cluster (Munich/Regensburg/Tegernsee) makes Fyndling one of the largest structured digital corpora of 15th–16th-century German cookbook recipes.
 
