@@ -13,12 +13,16 @@
   "icons": [
     {
       "src": "https://fyndling.de/assets/android-chrome-512x512.png",
-      "sizes": "512x512",
+      "sizes": [
+        "512x512"
+      ],
       "mimeType": "image/png"
     },
     {
       "src": "https://fyndling.de/assets/android-chrome-192x192.png",
-      "sizes": "192x192",
+      "sizes": [
+        "192x192"
+      ],
       "mimeType": "image/png"
     }
   ],
