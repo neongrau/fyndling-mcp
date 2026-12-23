@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.neongrau/fyndling-mcp",
   "title": "Fyndling",
-  "description": "Medieval markets, living-history events, meaderies, castles and 12,100+ historical recipes",
-  "version": "3.0.0",
+  "description": "Medieval markets, living-history events, meaderies, castles and 12,900+ historical recipes",
+  "version": "3.0.1",
   "websiteUrl": "https://fyndling.de",
   "repository": {
     "url": "https://github.com/neongrau/fyndling-mcp",
