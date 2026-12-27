@@ -194,7 +194,7 @@ No parameters.
 | `koch_kellermeisterei` | Koch und Kellermeisterei | 1574 | Early New High German | 110 |
 | `rasch` | Weinbuch (Johann Rasch) | ~1580 | Early New High German (Bavarian-Austrian, Vienna/Munich) | 147 |
 | `rumpolt` | Ein new Kochbuch (Marx Rumpolt) | 1581 | Early New High German (Frankfurt/Mainz) | 2028 |
-| `cogan` | The Haven of Health, drinks chapters: hippocras, mead, metheglin, braggot, buttered beer, aqua vitae and other distilled waters (Thomas Cogan) | 1584 | Early Modern English (London) | 23 |
+| `cogan` | The Haven of Health: hippocras, mead, metheglin, braggot, buttered beer, aqua vitae and other distilled waters, plus herb ales, almond milk, sauces and preserves (Thomas Cogan) | 1584 | Early Modern English (London) | 45 |
 | `dresden_b204` | Dresden Cookbook (Dresden, SLUB Mscr.Dresd.B.204) | late 16th c. | Early New High German (Upper Saxon, Dresden court kitchen) | 329 |
 | `plat` | The Jewell House of Art and Nature, Part 1: braggot, honey drinks, beer and cellar work (Hugh Plat) | 1594 | Early Modern English (London) | 9 |
 | `penot` | Tractatus varii, De Hydromelite: base mead, hop-juice mead and mead vinegar (Bernard G. Penot) | 1594 | Humanist Latin (Frankfurt am Main printing) | 3 |
